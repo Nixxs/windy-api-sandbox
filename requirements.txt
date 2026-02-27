@@ -4,3 +4,6 @@ geopandas
 shapely
 pyproj
 pyogrio
+numpy
+scipy
+matplotlib
